@@ -1,0 +1,2 @@
+# system_tray_hotkey_application
+タスクトレイ常駐型のグローバルホットキー検知アプリ
